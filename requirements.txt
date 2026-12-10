@@ -4,6 +4,9 @@ torchaudio==2.7.1+cu128
 --extra-index-url https://download.pytorch.org/whl/cu128
 
 albumentations==2.0.8
+opencv-python
+pillow
+numpy
 scikit-learn==1.7.0
 matplotlib>=3.10.3
 seaborn>=0.13.2
